@@ -32,8 +32,7 @@ Core capabilities covered by these docs:
 | **Integrations** | Zapier, Make.com, n8n.io, Airtable, Bubble.io, and the REST API. |
 | **Teams** | Shared workspaces and collaborative template management. |
 
-Typical render time is around 2 seconds against a stated 99.99% uptime target,
-with SOC 2 Type II certification.
+Typical render time is around 2 seconds against a stated 99.99% uptime target.
 
 ---
 
